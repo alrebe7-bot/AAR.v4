@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arr-dienstleistung.de/sitemap.xml

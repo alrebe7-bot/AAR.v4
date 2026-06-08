@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" fill="none">
+  <defs>
+    <linearGradient id="blueDot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Step 1 -->
+  <g transform="translate(0, 25)">
+    <circle cx="35" cy="35" r="35" fill="#2563eb" fill-opacity="0.08"/>
+    <circle cx="35" cy="35" r="22" fill="url(#blueDot)"/>
+    <text x="35" y="42" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="700" font-size="18">1</text>
+    <text x="75" y="32" fill="#0f172a" font-family="Arial" font-weight="700" font-size="14">Anfrage senden</text>
+    <text x="75" y="50" fill="#64748b" font-family="Arial" font-size="12">Rufen Sie uns an oder</text>
+    <text x="75" y="66" fill="#64748b" font-family="Arial" font-size="12">nutzen Sie das Formular</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <g transform="translate(145, 45)">
+    <line x1="0" y1="15" x2="40" y2="15" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3" opacity="0.4"/>
+    <polygon points="40,11 48,15 40,19" fill="#2563eb" opacity="0.4"/>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(200, 25)">
+    <circle cx="35" cy="35" r="35" fill="#2563eb" fill-opacity="0.08"/>
+    <circle cx="35" cy="35" r="22" fill="url(#blueDot)"/>
+    <text x="35" y="42" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="700" font-size="18">2</text>
+    <text x="75" y="32" fill="#0f172a" font-family="Arial" font-weight="700" font-size="14">Kostenlose Besichtigung</text>
+    <text x="75" y="50" fill="#64748b" font-family="Arial" font-size="12">Wir besichtigen vor Ort</text>
+    <text x="75" y="66" fill="#64748b" font-family="Arial" font-size="12">und erstellen ein Angebot</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <g transform="translate(345, 45)">
+    <line x1="0" y1="15" x2="40" y2="15" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3" opacity="0.4"/>
+    <polygon points="40,11 48,15 40,19" fill="#2563eb" opacity="0.4"/>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(400, 25)">
+    <circle cx="35" cy="35" r="35" fill="#2563eb" fill-opacity="0.08"/>
+    <circle cx="35" cy="35" r="22" fill="url(#blueDot)"/>
+    <text x="35" y="42" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="700" font-size="18">3</text>
+    <text x="75" y="32" fill="#0f172a" font-family="Arial" font-weight="700" font-size="14">Durchführung</text>
+    <text x="75" y="50" fill="#64748b" font-family="Arial" font-size="12">Wir räumen, sortieren,</text>
+    <text x="75" y="66" fill="#64748b" font-family="Arial" font-size="12">transportieren & entsorgen</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <g transform="translate(545, 45)">
+    <line x1="0" y1="15" x2="40" y2="15" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3" opacity="0.4"/>
+    <polygon points="40,11 48,15 40,19" fill="#2563eb" opacity="0.4"/>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(600, 25)">
+    <circle cx="35" cy="35" r="35" fill="#2563eb" fill-opacity="0.08"/>
+    <circle cx="35" cy="35" r="22" fill="url(#blueDot)"/>
+    <text x="35" y="42" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="700" font-size="18">4</text>
+    <text x="75" y="32" fill="#0f172a" font-family="Arial" font-weight="700" font-size="14">Fertig & sauber</text>
+    <text x="75" y="50" fill="#64748b" font-family="Arial" font-size="12">Sie erhalten eine saubere,</text>
+    <text x="75" y="66" fill="#64748b" font-family="Arial" font-size="12">leere Fläche</text>
+  </g>
+
+  <!-- Bottom decorative line -->
+  <line x1="30" y1="140" x2="770" y2="140" stroke="#2563eb" stroke-width="1" opacity="0.08" stroke-dasharray="6 4"/>
+</svg>
